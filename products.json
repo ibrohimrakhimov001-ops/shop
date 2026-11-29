@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 14:40:44",
+ "updated": "2026-11-29 14:40:58",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -2290,20 +2290,20 @@
    "link": ""
   },
   {
-   "id": 1795603030796,
-   "img": "photos/banner_1795603030796_3030.jpg",
-   "text": true,
-   "title": "IPhone 13 Pro 1 TB",
-   "tag": "Arzon narxda",
-   "link": "p:1794474790"
-  },
-  {
    "id": 1795945199698,
    "img": "photos/banner_1795945199698_45199.jpg",
    "text": true,
    "title": "iPhone 11 atiga 1.800.000 so'm",
    "tag": "Aksiya",
    "link": "p:1794578016"
+  },
+  {
+   "id": 1795603030796,
+   "img": "photos/banner_1795603030796_3030.jpg",
+   "text": true,
+   "title": "IPhone 13 Pro 1 TB",
+   "tag": "Arzon narxda",
+   "link": "p:1794474790"
   },
   {
    "id": 1794477975598,
