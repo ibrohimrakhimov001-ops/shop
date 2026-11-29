@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 14:41:01",
+ "updated": "2026-11-29 14:41:04",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -2282,20 +2282,20 @@
  ],
  "banners": [
   {
-   "id": 1794671915106,
-   "img": "photos/banner_1794671915106_71915.jpg",
-   "text": true,
-   "title": "18 Pro Max sotuv xiti🔥",
-   "tag": "",
-   "link": ""
-  },
-  {
    "id": 1795945199698,
    "img": "photos/banner_1795945199698_45199.jpg",
    "text": true,
    "title": "iPhone 11 atiga 1.800.000 so'm",
    "tag": "Aksiya",
    "link": "p:1794578016"
+  },
+  {
+   "id": 1794671915106,
+   "img": "photos/banner_1794671915106_71915.jpg",
+   "text": true,
+   "title": "18 Pro Max sotuv xiti🔥",
+   "tag": "",
+   "link": ""
   },
   {
    "id": 1795603030796,
