@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 14:39:59",
+ "updated": "2026-11-29 14:40:28",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -2306,20 +2306,20 @@
    "link": "p:1794474790"
   },
   {
-   "id": 1795603079571,
-   "img": "photos/banner_1795603079571_3079.jpg",
-   "text": true,
-   "title": "Android Kokand bilan yanada oson",
-   "tag": "",
-   "link": ""
-  },
-  {
    "id": 1795945199698,
    "img": "photos/banner_1795945199698_45199.jpg",
    "text": true,
    "title": "iPhone 11 atiga 1.800.000 so'm",
    "tag": "Aksiya",
    "link": "p:1794578016"
+  },
+  {
+   "id": 1795603079571,
+   "img": "photos/banner_1795603079571_3079.jpg",
+   "text": true,
+   "title": "Android Kokand bilan yanada oson",
+   "tag": "",
+   "link": ""
   }
  ],
  "rates": {
