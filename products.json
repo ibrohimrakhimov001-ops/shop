@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 14:40:31",
+ "updated": "2026-11-29 14:40:34",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -2290,20 +2290,20 @@
    "link": ""
   },
   {
-   "id": 1794477975598,
-   "img": "photos/banner_1794477975598_77975.jpg",
-   "text": true,
-   "title": "Ishonch bilan oson nasiyaga oling",
-   "tag": "",
-   "link": ""
-  },
-  {
    "id": 1795603030796,
    "img": "photos/banner_1795603030796_3030.jpg",
    "text": true,
    "title": "IPhone 13 Pro 1 TB",
    "tag": "Arzon narxda",
    "link": "p:1794474790"
+  },
+  {
+   "id": 1794477975598,
+   "img": "photos/banner_1794477975598_77975.jpg",
+   "text": true,
+   "title": "Ishonch bilan oson nasiyaga oling",
+   "tag": "",
+   "link": ""
   },
   {
    "id": 1795945199698,
