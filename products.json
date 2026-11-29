@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 09:33:27",
+ "updated": "2026-11-29 11:02:35",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -264,8 +264,13 @@
    "sold": false,
    "created": "2026-11-11 17:31",
    "channel_msgs": [
+    7766
+   ],
+   "old_msgs": [
     192
-   ]
+   ],
+   "posted_at": 1795932155,
+   "views_at_post": 11
   },
   {
    "name": "Redmi Note 17",
@@ -2296,5 +2301,5 @@
  },
  "post": false,
  "repost_h": 2.0,
- "last_auto": 1795924952
+ "last_auto": 1795932155
 }
