@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 11:17:02",
+ "updated": "2026-11-29 11:17:26",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -2220,10 +2220,10 @@
    "desc": "📱IPhone 12 Pro\n💽Xotira 128 GB \n☑️Holati ideal\n☑️Kafolat 1 oy\n📦Karobkasi bor\n🔋Batareka 82%\n💰Naqtga 530$\n     Furqat 100 (Kappon)\n📌Manzil: Qo'qon shahar,\n     Furqat 100 uy (Kappon)\n🛒Nasiya savdo✅\n📞+998912046465\n📞+998910010404",
    "memory": "128 GB",
    "battery": "82%",
-   "price": 530,
+   "price": 330,
    "state": "Ideal",
    "box": "Bor",
-   "branch": 1794379620332,
+   "branch": "1794379620332",
    "warranty": "1 oy",
    "id": 5933019495,
    "photos": [
@@ -2235,7 +2235,11 @@
     7767
    ],
    "posted_at": 1795933021,
-   "created": "2026-11-29 11:17"
+   "created": "2026-11-29 11:17",
+   "brand": "iPhone",
+   "old": null,
+   "sale": "",
+   "sale_until": ""
   }
  ],
  "branches": [
