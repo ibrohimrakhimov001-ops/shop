@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 11:27:04",
+ "updated": "2026-11-29 13:02:37",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -66,12 +66,17 @@
    "sold": false,
    "created": "2026-11-11 17:19",
    "channel_msgs": [
-    177
+    7769
    ],
    "brand": "iPhone",
    "old": 290,
    "sale": "−10%",
-   "sale_until": "2026-11-11"
+   "sale_until": "2026-11-11",
+   "old_msgs": [
+    177
+   ],
+   "posted_at": 1795939357,
+   "views_at_post": 13
   },
   {
    "name": "IPhone 11 Pro",
@@ -2324,5 +2329,5 @@
  },
  "post": false,
  "repost_h": 2.0,
- "last_auto": 1795932155
+ "last_auto": 1795939357
 }
