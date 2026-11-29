@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 13:36:18",
+ "updated": "2026-11-29 14:26:38",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -2238,6 +2238,28 @@
    ],
    "posted_at": 1795933623,
    "created": "2026-11-29 11:27"
+  },
+  {
+   "name": "IPhone 13 Pro Max",
+   "desc": "📱IPhone 13 Pro Max\n💽Xotira 128 GB \n☑️Holati ideal\n☑️Kafolat 1 oy\n📦Karopkasi yuq\n🔋Batareka 91%\n💰Naqtga 450$🔥\n📌Manzil: Qo'qon shahar,\n     Furqat 100 uy (Kappon)\n🛒Nasiya savdo✅\n📞+998912046465\n📞+998910010404",
+   "memory": "128 GB",
+   "battery": "91%",
+   "price": 450,
+   "state": "Ideal",
+   "box": "Yo'q",
+   "branch": 1794379620332,
+   "warranty": "1 oy",
+   "id": 5944397448,
+   "photos": [
+    "photos/5944397448_0.jpg"
+   ],
+   "sold": false,
+   "imported": true,
+   "channel_msgs": [
+    7770
+   ],
+   "posted_at": 1795944398,
+   "created": "2026-11-29 14:26"
   }
  ],
  "branches": [
