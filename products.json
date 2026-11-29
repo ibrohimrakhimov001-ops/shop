@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28 21:52:28",
+ "updated": "2026-11-29 09:02:32",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -90,8 +90,13 @@
    "sold": false,
    "created": "2026-11-11 17:19",
    "channel_msgs": [
+    7765
+   ],
+   "old_msgs": [
     178
-   ]
+   ],
+   "posted_at": 1795924952,
+   "views_at_post": 11
   },
   {
    "name": "IPhone 16 Pro Max",
@@ -2291,5 +2296,5 @@
  },
  "post": false,
  "repost_h": 2.0,
- "last_auto": 1795884748
+ "last_auto": 1795924952
 }
