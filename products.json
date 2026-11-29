@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 14:40:34",
+ "updated": "2026-11-29 14:40:41",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -2298,20 +2298,20 @@
    "link": "p:1794474790"
   },
   {
-   "id": 1794477975598,
-   "img": "photos/banner_1794477975598_77975.jpg",
-   "text": true,
-   "title": "Ishonch bilan oson nasiyaga oling",
-   "tag": "",
-   "link": ""
-  },
-  {
    "id": 1795945199698,
    "img": "photos/banner_1795945199698_45199.jpg",
    "text": true,
    "title": "iPhone 11 atiga 1.800.000 so'm",
    "tag": "Aksiya",
    "link": "p:1794578016"
+  },
+  {
+   "id": 1794477975598,
+   "img": "photos/banner_1794477975598_77975.jpg",
+   "text": true,
+   "title": "Ishonch bilan oson nasiyaga oling",
+   "tag": "",
+   "link": ""
   },
   {
    "id": 1795603079571,
