@@ -468,6 +468,34 @@ const callLink = (ph, cls, w = 20) => ph
   : `<button class="${cls}" onclick="toast('Telefon raqam kiritilmagan')">${svg(P.phone, '#fff', w)}&nbsp;Qo‘ng‘iroq</button>`;
 function openTg(u) { u = (u || '').replace(/^@/, ''); if (!u) return toast('Telegram ko‘rsatilmagan'); tg && tg.openTelegramLink ? tg.openTelegramLink('https://t.me/' + u) : (location.href = 'https://t.me/' + u); }
 
+/* ---------- ПК: горизонтальные ленты (.anav, .cats) тянутся мышью и крутятся колесом ---------- */
+(() => {
+  const HS = '.anav,.cats';
+  let drag = null;
+  document.addEventListener('mousedown', e => {
+    const el = e.button === 0 && e.target.closest(HS); if (!el) return;
+    drag = {el, x: e.clientX, sl: el.scrollLeft, moved: false};
+  });
+  document.addEventListener('mousemove', e => {
+    if (!drag) return;
+    const dx = e.clientX - drag.x;
+    if (Math.abs(dx) > 5) drag.moved = true;
+    if (drag.moved) { drag.el.scrollLeft = drag.sl - dx; e.preventDefault(); }
+  });
+  document.addEventListener('mouseup', () => {
+    if (drag && drag.moved) {   // после перетаскивания клик по кнопке не срабатывает
+      const el = drag.el, stop = ev => { ev.stopPropagation(); ev.preventDefault(); };
+      el.addEventListener('click', stop, true);
+      setTimeout(() => el.removeEventListener('click', stop, true), 50);
+    }
+    drag = null;
+  });
+  document.addEventListener('wheel', e => {
+    const el = e.target.closest(HS);
+    if (el && el.scrollWidth > el.clientWidth && Math.abs(e.deltaY) > Math.abs(e.deltaX)) { el.scrollLeft += e.deltaY; e.preventDefault(); }
+  }, {passive: false});
+})();
+
 /* ---------- клавиатура: прячем нижние панели, поле в центр ---------- */
 document.addEventListener('focusin', e => { if (e.target.matches('input:not([type=checkbox]):not([type=file]),select')) { if (!e.target.hasAttribute('enterkeyhint')) e.target.setAttribute('enterkeyhint', 'done'); document.body.classList.add('kb'); setTimeout(() => e.target.scrollIntoView({block: 'center', behavior: 'smooth'}), 300); } });
 // клавиатура прячется: нажатие вне поля или Enter/«Готово»
