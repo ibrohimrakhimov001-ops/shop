@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 15:41:43",
+ "updated": "2026-12-01 17:41:47",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -502,8 +502,13 @@
    "sold": false,
    "created": "2026-11-12 14:24",
    "channel_msgs": [
+    7795
+   ],
+   "old_msgs": [
     218
-   ]
+   ],
+   "posted_at": 1796128907,
+   "views_at_post": 19
   },
   {
    "name": "Samsung S24 Ultra",
@@ -2417,5 +2422,5 @@
  },
  "post": false,
  "repost_h": 2.0,
- "last_auto": 1796121703
+ "last_auto": 1796128907
 }
