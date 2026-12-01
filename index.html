@@ -921,7 +921,7 @@ function calcPage() {   // как в боте @Androidkokandbot: ISHONCH (narx×
     if (ish <= 0) { out.innerHTML = '<div class="empty">Oldindan to‘lov telefon narxidan katta</div>'; return; }
     out.innerHTML = `<div class="ccard">${head('bank', 'ISHONCH · Rasmiy')}${tbl(ish, [[3, R.r3], [6, R.r6], [12, R.r12]])}</div>
       <div class="ccard">${head('bank', 'ISHONCH · No rasmiy')}${tbl(ish, [[12, R.n12]])}</div>
-      <div class="ccard">${head('bag', 'BIRZUM NASIYA')}${tbl(bz, [[3, 15], [6, 20], [12, 38]])}</div>`;
+      <div class="ccard">${head('bag', 'BIRZUM NASIYA')}${tbl(bz, [[3, 15], [6, 25], [12, 38]])}</div>`;
   };
   inp.oninput = draw;
   dn.oninput = () => { const v = +dn.value.replace(/\D/g, '') || 0; dn.value = v ? fmt(v) : ''; draw(); };
