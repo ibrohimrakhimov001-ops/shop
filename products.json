@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 14:10:55",
+ "updated": "2026-12-01 15:41:43",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -457,13 +457,14 @@
    "sold": false,
    "created": "2026-11-12 14:23",
    "channel_msgs": [
-    7752
+    7794
    ],
    "old_msgs": [
-    216
+    216,
+    7752
    ],
-   "posted_at": 1795848290,
-   "views_at_post": 21
+   "posted_at": 1796121703,
+   "views_at_post": 23
   },
   {
    "name": "Samsung S22 (Dubay)",
@@ -2416,5 +2417,5 @@
  },
  "post": false,
  "repost_h": 2.0,
- "last_auto": 1796106587
+ "last_auto": 1796121703
 }
