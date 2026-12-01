@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 19:41:50",
+ "updated": "2026-12-01 21:52:06",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -164,14 +164,15 @@
    "sold": false,
    "imported": true,
    "channel_msgs": [
-    7763
+    7797
    ],
    "created": "2026-11-11 17:31",
    "old_msgs": [
-    186
+    186,
+    7763
    ],
-   "posted_at": 1795877533,
-   "views_at_post": 9
+   "posted_at": 1796143926,
+   "views_at_post": 11
   },
   {
    "name": "Samsung A18",
@@ -2427,5 +2428,5 @@
  },
  "post": false,
  "repost_h": 2.0,
- "last_auto": 1796136110
+ "last_auto": 1796143926
 }
