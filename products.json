@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 11:55:54",
+ "updated": "2026-12-01 13:34:18",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -2324,6 +2324,28 @@
    ],
    "posted_at": 1796108153,
    "created": "2026-12-01 11:55"
+  },
+  {
+   "name": "IPhone 15 Pro",
+   "desc": "📱IPhone 15 Pro\n💽Xotira 256 GB\n☑️Holati ideal\n☑️Kafolat 1 oy\n📦Karopkasi bor\n🔋Batareka 90%\n💰Naqtga 620$\n📌Manzil: Qo’qon shahar,\n     Furqat 100 uy (Kappon)\n🛒Nasiya savdo✅\n📞+998912046465\n📞+998910010404",
+   "memory": "256 GB",
+   "battery": "90%",
+   "price": 620,
+   "state": "Ideal",
+   "box": "Bor",
+   "branch": 1794379620332,
+   "warranty": "1 oy",
+   "id": 6114056537,
+   "photos": [
+    "photos/6114056537_0.jpg"
+   ],
+   "sold": false,
+   "imported": true,
+   "channel_msgs": [
+    7791
+   ],
+   "posted_at": 1796114057,
+   "created": "2026-12-01 13:34"
   }
  ],
  "branches": [
