@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 11:03:44",
+ "updated": "2026-12-02 11:05:19",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -2371,11 +2371,12 @@
    "price": 1160,
    "state": "Ideal",
    "box": "Bor",
-   "branch": 1794379620332,
+   "branch": "1794379620332",
    "warranty": "1 oy",
    "id": 6191423169,
    "photos": [
-    "photos/6191423169_0.jpg"
+    "photos/6191423169_19226_0.jpg",
+    "photos/6191423169_19353_1.jpg"
    ],
    "sold": false,
    "imported": true,
@@ -2383,7 +2384,11 @@
     7801
    ],
    "posted_at": 1796191423,
-   "created": "2026-12-02 11:03"
+   "created": "2026-12-02 11:03",
+   "brand": "iPhone",
+   "old": null,
+   "sale": "",
+   "sale_until": ""
   }
  ],
  "branches": [
