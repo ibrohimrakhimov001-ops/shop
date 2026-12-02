@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 22:01:54",
+ "updated": "2026-12-02 09:02:10",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -1841,14 +1841,15 @@
    "sold": false,
    "imported": true,
    "channel_msgs": [
-    7742
+    7798
    ],
    "created": "2026-11-23 17:47",
    "old_msgs": [
-    7707
+    7707,
+    7742
    ],
-   "posted_at": 1795775638,
-   "views_at_post": 3
+   "posted_at": 1796184130,
+   "views_at_post": 5
   },
   {
    "name": "IPhone 18 Pro Max",
@@ -2428,5 +2429,5 @@
  },
  "post": false,
  "repost_h": 2.0,
- "last_auto": 1796143926
+ "last_auto": 1796184130
 }
