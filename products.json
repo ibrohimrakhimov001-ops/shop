@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 11:05:19",
+ "updated": "2026-12-02 11:06:20",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -1349,7 +1349,7 @@
    "price": 520,
    "state": "Ideal",
    "box": "Yo'q",
-   "branch": 1794379620332,
+   "branch": "1794386923402",
    "warranty": "1 oy",
    "id": 4731600196,
    "photos": [
@@ -1365,7 +1365,11 @@
     7668
    ],
    "posted_at": 1795953764,
-   "views_at_post": 9
+   "views_at_post": 9,
+   "brand": "iPhone",
+   "old": null,
+   "sale": "",
+   "sale_until": ""
   },
   {
    "name": "IPhone 13 Pro Max",
