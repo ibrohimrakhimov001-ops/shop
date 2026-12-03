@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 13:12:37",
+ "updated": "2026-12-03 15:12:41",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -237,15 +237,16 @@
    "sold": false,
    "imported": true,
    "channel_msgs": [
-    7778
+    7811
    ],
    "created": "2026-11-11 17:32",
    "old_msgs": [
     195,
-    7735
+    7735,
+    7778
    ],
-   "posted_at": 1796025779,
-   "views_at_post": 3
+   "posted_at": 1796292761,
+   "views_at_post": 4
   },
   {
    "name": "Poco X8 Pro",
@@ -2470,5 +2471,5 @@
  },
  "post": false,
  "repost_h": 2.0,
- "last_auto": 1796285557
+ "last_auto": 1796292761
 }
