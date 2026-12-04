@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 11:39:31",
+ "updated": "2026-12-04 13:39:33",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -1077,14 +1077,15 @@
    "sold": false,
    "imported": true,
    "channel_msgs": [
-    7779
+    7818
    ],
    "created": "2026-11-14 10:26",
    "old_msgs": [
-    7647
+    7647,
+    7779
    ],
-   "posted_at": 1796032982,
-   "views_at_post": 14
+   "posted_at": 1796373573,
+   "views_at_post": 16
   },
   {
    "name": "IPhone 14",
@@ -2477,5 +2478,5 @@
  },
  "post": false,
  "repost_h": 2.0,
- "last_auto": 1796366371
+ "last_auto": 1796373573
 }
