@@ -288,6 +288,7 @@ function askWrite() {
   try {
     const u = tg && tg.initDataUnsafe && tg.initDataUnsafe.user;
     if (!u || u.allows_write_to_pm || !tg.requestWriteAccess || !tg.isVersionAtLeast || !tg.isVersionAtLeast('6.9')) return;
+    if (tg.initDataUnsafe.start_param === 'wareset') localStorage.removeItem('wa_asked2');   // для проверки: t.me/бот?startapp=wareset
     if (localStorage.getItem('wa_asked2')) return;
     localStorage.setItem('wa_asked2', '1');
     tg.requestWriteAccess(ok => { if (ok) call('/api/wa', {}).catch(() => {}); });
