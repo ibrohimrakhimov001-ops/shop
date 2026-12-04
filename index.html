@@ -288,8 +288,8 @@ function askWrite() {
   try {
     const u = tg && tg.initDataUnsafe && tg.initDataUnsafe.user;
     if (!u || u.allows_write_to_pm || !tg.requestWriteAccess || !tg.isVersionAtLeast || !tg.isVersionAtLeast('6.9')) return;
-    if (localStorage.getItem('wa_asked')) return;
-    localStorage.setItem('wa_asked', '1');
+    if (localStorage.getItem('wa_asked2')) return;
+    localStorage.setItem('wa_asked2', '1');
     tg.requestWriteAccess(ok => { if (ok) call('/api/wa', {}).catch(() => {}); });
   } catch (e) {}
 }
