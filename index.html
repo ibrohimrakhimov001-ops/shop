@@ -293,7 +293,7 @@ function askWrite() {
     tg.requestWriteAccess(ok => { if (ok) call('/api/wa', {}).catch(() => {}); });
   } catch (e) {}
 }
-setTimeout(askWrite, 4000);
+setTimeout(askWrite, 2000);
 if (tg) { tg.ready(); tg.expand(); tg.setHeaderColor && tg.setHeaderColor('#E6F5EA'); tg.disableVerticalSwipes && tg.disableVerticalSwipes(); }
 const API = 'https://api.github.com/repos/ibrohimrakhimov001-ops/shop/contents/products.json';
 const RAW = 'https://raw.githubusercontent.com/ibrohimrakhimov001-ops/shop/main/';
