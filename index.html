@@ -283,6 +283,17 @@ h1{margin:0;font-size:26px;font-weight:800;line-height:1.15}
 <div id="app"></div>
 <script>
 const tg = window.Telegram && Telegram.WebApp;
+// один раз просим разрешение писать — иначе рассылка не дойдёт тем, кто не нажимал Start
+function askWrite() {
+  try {
+    const u = tg && tg.initDataUnsafe && tg.initDataUnsafe.user;
+    if (!u || u.allows_write_to_pm || !tg.requestWriteAccess || !tg.isVersionAtLeast || !tg.isVersionAtLeast('6.9')) return;
+    if (localStorage.getItem('wa_asked')) return;
+    localStorage.setItem('wa_asked', '1');
+    tg.requestWriteAccess(ok => { if (ok) call('/api/wa', {}).catch(() => {}); });
+  } catch (e) {}
+}
+setTimeout(askWrite, 4000);
 if (tg) { tg.ready(); tg.expand(); tg.setHeaderColor && tg.setHeaderColor('#E6F5EA'); tg.disableVerticalSwipes && tg.disableVerticalSwipes(); }
 const API = 'https://api.github.com/repos/ibrohimrakhimov001-ops/shop/contents/products.json';
 const RAW = 'https://raw.githubusercontent.com/ibrohimrakhimov001-ops/shop/main/';
