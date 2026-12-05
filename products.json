@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 21:49:52",
+ "updated": "2026-12-05 09:09:55",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -1256,14 +1256,15 @@
    "sold": false,
    "imported": true,
    "channel_msgs": [
-    7796
+    7824
    ],
    "created": "2026-11-14 15:46",
    "old_msgs": [
-    7661
+    7661,
+    7796
    ],
-   "posted_at": 1796136110,
-   "views_at_post": 16
+   "posted_at": 1796443795,
+   "views_at_post": 18
   },
   {
    "name": "IPhone 14 Pro",
@@ -2507,5 +2508,5 @@
  },
  "post": false,
  "repost_h": 2.0,
- "last_auto": 1796402992
+ "last_auto": 1796443795
 }
