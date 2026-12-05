@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 15:46:54",
+ "updated": "2026-12-05 17:46:56",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -1230,14 +1230,15 @@
    "sold": false,
    "imported": true,
    "channel_msgs": [
-    7803
+    7830
    ],
    "created": "2026-11-14 15:45",
    "old_msgs": [
     7660,
-    7760
+    7760,
+    7803
    ],
-   "posted_at": 1796205736,
+   "posted_at": 1796474816,
    "views_at_post": 9
   },
   {
@@ -2510,5 +2511,5 @@
  },
  "post": false,
  "repost_h": 2.0,
- "last_auto": 1796467614
+ "last_auto": 1796474816
 }
