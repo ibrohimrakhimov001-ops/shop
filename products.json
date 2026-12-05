@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 17:51:12",
+ "updated": "2026-12-05 18:11:35",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -2450,11 +2450,11 @@
    "price": 620,
    "state": "Ideal",
    "box": "Yo'q",
-   "branch": 1794379620332,
+   "branch": "1794379620332",
    "warranty": "1 oy",
    "id": 6475070504,
    "photos": [
-    "photos/6475070504_0.jpg"
+    "photos/6475070504_95054_0.jpg"
    ],
    "sold": false,
    "imported": true,
@@ -2462,7 +2462,11 @@
     7832
    ],
    "posted_at": 1796475072,
-   "created": "2026-12-05 17:51"
+   "created": "2026-12-05 17:51",
+   "brand": "iPhone",
+   "old": null,
+   "sale": "",
+   "sale_until": ""
   }
  ],
  "branches": [
