@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 13:14:41",
+ "updated": "2026-12-06 15:03:04",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -1678,14 +1678,15 @@
    "sold": false,
    "imported": true,
    "channel_msgs": [
-    7775
+    7839
    ],
    "created": "2026-11-20 13:49",
    "old_msgs": [
-    7691
+    7691,
+    7775
    ],
-   "posted_at": 1795968170,
-   "views_at_post": 5
+   "posted_at": 1796551384,
+   "views_at_post": 9
   },
   {
    "name": "18 Pro Max 1sim+esim✅",
@@ -2582,5 +2583,5 @@
  },
  "post": false,
  "repost_h": 2.0,
- "last_auto": 1796544180
+ "last_auto": 1796551384
 }
