@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 13:03:00",
+ "updated": "2026-12-06 13:14:41",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -2490,6 +2490,28 @@
    ],
    "posted_at": 1796540475,
    "created": "2026-12-06 12:01"
+  },
+  {
+   "name": "IPhone 14 Pro Max",
+   "desc": "📱IPhone 14 Pro Max\n📶2 Sim\n💽Xotira 256GB\n☑️Holati ideal\n☑️Kafolat 1 oy\n📦Karopkasi yuq\n🔋Batareka 89%\n💰Naqtga 600$\n📌Manzil: Qo'qon shahar,\n     Furqat 100 uy (Kappon)\n🛒Nasiya savdoga:\n🔢Bosh to’lov: 0\n📕12 oyga: 948.000 so’m\n📒6 oyga: 1.595.000 so’m\n📗3 oyga: 2.934.000 so’m\n📞+998912046465\n📞+998910010404",
+   "memory": "256 GB",
+   "battery": "89%",
+   "price": 600,
+   "state": "Ideal",
+   "box": "Yo'q",
+   "branch": 1794379620332,
+   "warranty": "1 oy",
+   "id": 6544879764,
+   "photos": [
+    "photos/6544879764_0.jpg"
+   ],
+   "sold": false,
+   "imported": true,
+   "channel_msgs": [
+    7838
+   ],
+   "posted_at": 1796544881,
+   "created": "2026-12-06 13:14"
   }
  ],
  "branches": [
