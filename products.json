@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 11:02:58",
+ "updated": "2026-12-06 12:01:15",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -2472,6 +2472,23 @@
    "old": null,
    "sale": "",
    "sale_until": ""
+  },
+  {
+   "name": "18 Pro Max 1sim+esim✅",
+   "desc": "18 Pro Max 1sim+esim✅\nBurgundy 256GB 1720$🔥",
+   "memory": "256 GB",
+   "price": 1720,
+   "id": 6540473573,
+   "photos": [
+    "photos/6540473573_0.jpg"
+   ],
+   "sold": false,
+   "imported": true,
+   "channel_msgs": [
+    7836
+   ],
+   "posted_at": 1796540475,
+   "created": "2026-12-06 12:01"
   }
  ],
  "branches": [
