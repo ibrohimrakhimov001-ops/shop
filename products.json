@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 12:01:15",
+ "updated": "2026-12-06 13:03:00",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -1936,14 +1936,15 @@
    "sold": false,
    "imported": true,
    "channel_msgs": [
-    7776
+    7837
    ],
    "created": "2026-11-24 11:23",
    "old_msgs": [
-    7712
+    7712,
+    7776
    ],
-   "posted_at": 1796011374,
-   "views_at_post": 2
+   "posted_at": 1796544180,
+   "views_at_post": 5
   },
   {
    "name": "Samsung S26 Ultra",
@@ -2559,5 +2560,5 @@
  },
  "post": false,
  "repost_h": 2.0,
- "last_auto": 1796536978
+ "last_auto": 1796544180
 }
