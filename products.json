@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 19:56:02",
+ "updated": "2026-12-06 19:56:21",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -1248,10 +1248,10 @@
    "desc": "📱IPhone 15 Pro\n📶 2 ta sim karta✅\n💽Xotira 256 GB\n☑️Holati ideal\n☑️Kafolat 1 oy\n📦Karopkasi bor\n🔋Batareka 89%\n💰Naqtga 670$\n📌Manzil: Qo’qon shahar,\n     Istiqlol 37 (Gorod)\n🛒Nasiya savdo✅\n📞+998910010404\n📞+998912046465",
    "memory": "256 GB",
    "battery": "89%",
-   "price": 670,
+   "price": 595,
    "state": "Ideal",
    "box": "Bor",
-   "branch": 1794386923402,
+   "branch": "1794386923402",
    "warranty": "1 oy",
    "id": 4653171192,
    "photos": [
@@ -1268,7 +1268,11 @@
     7796
    ],
    "posted_at": 1796443795,
-   "views_at_post": 18
+   "views_at_post": 18,
+   "brand": "iPhone",
+   "old": null,
+   "sale": "",
+   "sale_until": ""
   },
   {
    "name": "IPhone 14 Pro",
