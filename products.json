@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 16:19:54",
+ "updated": "2026-12-07 18:00:48",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -2640,6 +2640,28 @@
    ],
    "posted_at": 1796641311,
    "created": "2026-12-07 16:01"
+  },
+  {
+   "name": "IPhone 14 Pro",
+   "desc": "📱IPhone 14 Pro\n📶 2 ta sim karta✅\n💽Xotira 128 GB\n☑️Holati ideal\n☑️Kafolat 1 oy\n📦Karopkasi yo’q\n🔋Batareka 100%\n💰Naqtga 460$🔥\n📌Manzil: Qo'qon shahar,\n     Istiqlol 31 uy (Gorod)\n🛒Nasiya savdo\n📞+998912046465\n📞+998910010404",
+   "memory": "128 GB",
+   "battery": "100%",
+   "price": 460,
+   "state": "Ideal",
+   "box": "Yo'q",
+   "branch": 1794386923402,
+   "warranty": "1 oy",
+   "id": 6648446785,
+   "photos": [
+    "photos/6648446785_0.jpg"
+   ],
+   "sold": false,
+   "imported": true,
+   "channel_msgs": [
+    7859
+   ],
+   "posted_at": 1796648448,
+   "created": "2026-12-07 18:00"
   }
  ],
  "branches": [
