@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 18:38:50",
+ "updated": "2026-12-07 20:38:55",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -938,12 +938,13 @@
    "sale_until": "",
    "branch": "1794386923402",
    "channel_msgs": [
-    7808
+    7861
    ],
-   "posted_at": 1796277753,
-   "views_at_post": 9,
+   "posted_at": 1796657935,
+   "views_at_post": 12,
    "old_msgs": [
-    7749
+    7749,
+    7808
    ]
   },
   {
@@ -2733,5 +2734,5 @@
  },
  "post": false,
  "repost_h": 2.0,
- "last_auto": 1796650730
+ "last_auto": 1796657935
 }
