@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 11:08:52",
+ "updated": "2026-12-07 11:13:40",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -2549,6 +2549,28 @@
    "old_msgs": [
     7846
    ]
+  },
+  {
+   "name": "IPhone 14",
+   "desc": "📱IPhone 14 \n💽Xotira 128GB\n☑️Holati ideal\n☑️Kafolat 1 oy\n📦Karopkasi bor\n🔋Batareka 88%\n💰Narxi 380$\n     Furqat 100 (Kappon)\n📌Manzil: Qo'qon shahar,\n     Furqat 100 uy (Kappon)\n🛒Nasiya savdo✅\n📞+998912046465\n📞+998910010404",
+   "memory": "128 GB",
+   "battery": "88%",
+   "price": 380,
+   "state": "Ideal",
+   "box": "Bor",
+   "branch": 1794379620332,
+   "warranty": "1 oy",
+   "id": 6624018925,
+   "photos": [
+    "photos/6624018925_0.jpg"
+   ],
+   "sold": false,
+   "imported": true,
+   "channel_msgs": [
+    7848
+   ],
+   "posted_at": 1796624020,
+   "created": "2026-12-07 11:13"
   }
  ],
  "branches": [
