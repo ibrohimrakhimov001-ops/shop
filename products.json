@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 16:19:26",
+ "updated": "2026-12-07 16:19:54",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -2610,10 +2610,14 @@
    "sold": false,
    "imported": true,
    "channel_msgs": [
+    7857
+   ],
+   "posted_at": 1796642394,
+   "created": "2026-12-07 16:00",
+   "old_msgs": [
     7854
    ],
-   "posted_at": 1796641220,
-   "created": "2026-12-07 16:00"
+   "views_at_post": 1
   },
   {
    "name": "IPhone 17 Pro Max",
@@ -2706,5 +2710,5 @@
  },
  "post": false,
  "repost_h": 2.0,
- "last_auto": 1796631527
+ "last_auto": 1796642394
 }
