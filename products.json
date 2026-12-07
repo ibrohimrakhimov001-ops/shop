@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 11:13:40",
+ "updated": "2026-12-07 12:11:53",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -2571,6 +2571,27 @@
    ],
    "posted_at": 1796624020,
    "created": "2026-12-07 11:13"
+  },
+  {
+   "name": "Samsung S26 Ultra",
+   "desc": "📱Samsung S26 Ultra\n📶Dubay 2 sim karta✅\n💽Xotira 12/256 GB\n☑️Holati zo’r\n☑️Kafolat 1 oy\n📦Karopkasi bor\n🔋Batareka 5000mAh\n💰Narxi 890$🔥\n📌Manzil: Qo’qon shahar,\n     Furqat 100 (Kappon)\n🛒Nasiya savdo✅\n📞+998910010404\n📞+998912046465",
+   "memory": "12/256 GB",
+   "price": 890,
+   "state": "Zo'r",
+   "box": "Bor",
+   "branch": 1794379620332,
+   "warranty": "1 oy",
+   "id": 6627512326,
+   "photos": [
+    "photos/6627512326_0.jpg"
+   ],
+   "sold": false,
+   "imported": true,
+   "channel_msgs": [
+    7849
+   ],
+   "posted_at": 1796627513,
+   "created": "2026-12-07 12:11"
   }
  ],
  "branches": [
