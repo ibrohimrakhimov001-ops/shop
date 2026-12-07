@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 13:18:47",
+ "updated": "2026-12-07 16:00:20",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -2593,6 +2593,27 @@
    ],
    "posted_at": 1796627513,
    "created": "2026-12-07 12:11"
+  },
+  {
+   "name": "Samsung S24 Plus",
+   "desc": "📱Samsung S24 Plus\n💽Xotira 12/256 GB\n☑️Holati ideal\n☑️Kafolat 1 oy\n📦Karopkasi yo’q\n🔋Batareka 4900mAh\n💰Naqtga 450$\n📌Manzil: Qo’qon shahar,\n     Furqat 100 (Kappon)\n🛒Nasiya savdo✅\n📞+998910010404\n📞+998912046465",
+   "memory": "12/256 GB",
+   "price": 450,
+   "state": "Ideal",
+   "box": "Yo'q",
+   "branch": 1794379620332,
+   "warranty": "1 oy",
+   "id": 6641217228,
+   "photos": [
+    "photos/6641217228_0.jpg"
+   ],
+   "sold": false,
+   "imported": true,
+   "channel_msgs": [
+    7854
+   ],
+   "posted_at": 1796641220,
+   "created": "2026-12-07 16:00"
   }
  ],
  "branches": [
