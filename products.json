@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 12:12:21",
+ "updated": "2026-12-08 12:13:33",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -2709,6 +2709,28 @@
    ],
    "posted_at": 1796713940,
    "created": "2026-12-08 12:12"
+  },
+  {
+   "name": "IPhone 17 Pro Max",
+   "desc": "📱IPhone 17 Pro Max\n💽Xotira 256 GB\n☑️Holati ideal\n☑️Kafolat 1 oy\n📦Karopkasi bor\n🔋Batareka 100% 179sikl\n💰Naqtga 1280$🔥\n📌Manzil: Qo'qon shahar,\n     Istiqlol 31 uy (Gorod)\n🛒Nasiya savdo✅\n📞+998912046465\n📞+998910010404",
+   "memory": "256 GB",
+   "battery": "100%",
+   "price": 1280,
+   "state": "Ideal",
+   "box": "Bor",
+   "branch": 1794386923402,
+   "warranty": "1 oy",
+   "id": 6714011254,
+   "photos": [
+    "photos/6714011254_0.jpg"
+   ],
+   "sold": false,
+   "imported": true,
+   "channel_msgs": [
+    7866
+   ],
+   "posted_at": 1796714012,
+   "created": "2026-12-08 12:13"
   }
  ],
  "branches": [
