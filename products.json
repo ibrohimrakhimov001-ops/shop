@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 09:08:59",
+ "updated": "2026-12-08 10:53:04",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -2665,6 +2665,27 @@
    ],
    "posted_at": 1796648448,
    "created": "2026-12-07 18:00"
+  },
+  {
+   "name": "Redmi Note 15",
+   "desc": "📱Redmi Note 15\n💽Xotira 8/256 GB\n☑️Holati ideal\n☑️Kafolat 1 oy\n📦Karopkasi bor\n🔋Batareka 6000mAh\n💰Naqtga 180$\n📌Manzil: Qo'qon shahar,\n     Istiqlol 31 uy (Gorod)\n🛒Nasiya savdo✅\n📞+998912046465\n📞+998910010404",
+   "memory": "8/256 GB",
+   "price": 180,
+   "state": "Ideal",
+   "box": "Bor",
+   "branch": 1794386923402,
+   "warranty": "1 oy",
+   "id": 6709182427,
+   "photos": [
+    "photos/6709182427_0.jpg"
+   ],
+   "sold": false,
+   "imported": true,
+   "channel_msgs": [
+    7863
+   ],
+   "posted_at": 1796709183,
+   "created": "2026-12-08 10:53"
   }
  ],
  "branches": [
