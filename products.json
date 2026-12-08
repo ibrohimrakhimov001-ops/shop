@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 10:53:04",
+ "updated": "2026-12-08 11:29:04",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -1138,14 +1138,15 @@
    "sold": false,
    "imported": true,
    "channel_msgs": [
-    7740
+    7864
    ],
    "created": "2026-11-14 10:48",
    "old_msgs": [
-    7653
+    7653,
+    7740
    ],
-   "posted_at": 1795775610,
-   "views_at_post": 18
+   "posted_at": 1796711344,
+   "views_at_post": 26
   },
   {
    "name": "Samsung Z Flip 6",
@@ -2756,5 +2757,5 @@
  },
  "post": false,
  "repost_h": 2.0,
- "last_auto": 1796702939
+ "last_auto": 1796711344
 }
