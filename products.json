@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 20:57:35",
+ "updated": "2026-12-08 21:49:20",
  "kurs": 12150,
  "phone": "",
  "tg": "",
@@ -1215,16 +1215,17 @@
    "sold": false,
    "imported": true,
    "channel_msgs": [
-    7828
+    7875
    ],
    "created": "2026-11-14 15:43",
    "old_msgs": [
     7659,
     7758,
-    7802
+    7802,
+    7828
    ],
-   "posted_at": 1796467614,
-   "views_at_post": 9
+   "posted_at": 1796748560,
+   "views_at_post": 11
   },
   {
    "name": "IPhone 13 mini",
@@ -2883,5 +2884,5 @@
  },
  "post": false,
  "repost_h": 2.0,
- "last_auto": 1796741355
+ "last_auto": 1796748560
 }
