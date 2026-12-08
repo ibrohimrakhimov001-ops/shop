@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 16:07:40",
+ "updated": "2026-12-08 17:49:13",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -1240,16 +1240,17 @@
    "sold": false,
    "imported": true,
    "channel_msgs": [
-    7830
+    7873
    ],
    "created": "2026-11-14 15:45",
    "old_msgs": [
     7660,
     7760,
-    7803
+    7803,
+    7830
    ],
-   "posted_at": 1796474816,
-   "views_at_post": 9
+   "posted_at": 1796734153,
+   "views_at_post": 10
   },
   {
    "name": "IPhone 15 Pro",
@@ -2879,5 +2880,5 @@
  },
  "post": false,
  "repost_h": 2.0,
- "last_auto": 1796726949
+ "last_auto": 1796734153
 }
