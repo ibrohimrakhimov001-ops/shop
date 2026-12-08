@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 11:29:04",
+ "updated": "2026-12-08 12:12:21",
  "kurs": 12100,
  "phone": "",
  "tg": "",
@@ -2687,6 +2687,28 @@
    ],
    "posted_at": 1796709183,
    "created": "2026-12-08 10:53"
+  },
+  {
+   "name": "IPhone 17 Pro Max",
+   "desc": "📱IPhone 17 Pro Max\n📶 2 ta sim karta✅\n💽Xotira 256 GB\n☑️Holati zo’r\n☑️Kafolat 1 oy\n📦Karopkasi yo’q\n🔋Batareka 99%\n💰Naqtga 1200$🔥\n📌Manzil: Qo'qon shahar,\n     Istiqlol 31 uy (Gorod)\n🛒Nasiya savdo✅\n📞+998912046465\n📞+998910010404",
+   "memory": "256 GB",
+   "battery": "99%",
+   "price": 1200,
+   "state": "Zo'r",
+   "box": "Yo'q",
+   "branch": 1794386923402,
+   "warranty": "1 oy",
+   "id": 6713939450,
+   "photos": [
+    "photos/6713939450_0.jpg"
+   ],
+   "sold": false,
+   "imported": true,
+   "channel_msgs": [
+    7865
+   ],
+   "posted_at": 1796713940,
+   "created": "2026-12-08 12:12"
   }
  ],
  "branches": [
