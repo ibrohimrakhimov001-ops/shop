@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 14:19:29",
+ "updated": "2026-12-09 14:19:49",
  "kurs": 12150,
  "phone": "",
  "tg": "",
@@ -2817,6 +2817,29 @@
    ],
    "posted_at": 1796727991,
    "created": "2026-12-08 16:06"
+  },
+  {
+   "name": "IPhone 14 Pro Max",
+   "desc": "📱IPhone 14 Pro Max\n📶 2 ta sim karta✅\n💽Xotira 512 GB\n☑️Holati ideal🔥\n☑️Kafolat 1 oy\n📦Karopkasi yoʻq\n🔋Batareka 89$\n💰Naqtga 620$\n📌Manzil: Qoʻqon shahar,\n     Istiqlol 37 uy (Gorod)\n🛒Nasiya savdo✅\n📞+998912046465\n📞+998910010404",
+   "memory": "512 GB",
+   "battery": "89%",
+   "price": 89,
+   "state": "Ideal",
+   "box": "Bor",
+   "branch": 1794386923402,
+   "warranty": "1 oy",
+   "id": 6807986915,
+   "photos": [
+    "photos/6807986915_0.jpg"
+   ],
+   "sold": false,
+   "imported": true,
+   "channel_msgs": [
+    7882,
+    7883
+   ],
+   "posted_at": 1796807988,
+   "created": "2026-12-09 14:19"
   }
  ],
  "branches": [
