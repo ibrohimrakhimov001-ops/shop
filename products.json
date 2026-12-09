@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 14:20:29",
+ "updated": "2026-12-09 14:22:08",
  "kurs": 12150,
  "phone": "",
  "tg": "",
@@ -1085,10 +1085,10 @@
    "desc": "📱IPhone 14 Pro\n💽Xotira 128GB\n☑️Holati ideal\n☑️Kafolat 1 oy\n📦Karopkasi yuq\n🔋Batareka 85%\n💰Narxi 520$\n📌Manzil: Qo’qon shahar,\n     Furqat 100 (Kappon)\n🛒Nasiya savdo✅\n📞+998912046465\n📞+998910010404",
    "memory": "128 GB",
    "battery": "85%",
-   "price": 520,
+   "price": 500,
    "state": "Ideal",
-   "box": "Yo'q",
-   "branch": 1794379620332,
+   "box": "Yo‘q",
+   "branch": "1794379620332",
    "warranty": "1 oy",
    "id": 4633991674,
    "photos": [
@@ -1106,7 +1106,11 @@
     7818
    ],
    "posted_at": 1796702939,
-   "views_at_post": 18
+   "views_at_post": 18,
+   "brand": "iPhone",
+   "old": null,
+   "sale": "",
+   "sale_until": ""
   },
   {
    "name": "IPhone 14",
