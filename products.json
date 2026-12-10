@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 11:09:41",
+ "updated": "2026-12-10 11:44:53",
  "kurs": 12150,
  "phone": "",
  "tg": "",
@@ -2843,6 +2843,27 @@
    ],
    "posted_at": 1796815146,
    "created": "2026-12-09 16:19"
+  },
+  {
+   "name": "Samsung S23 Ultra",
+   "desc": "📱Samsung S23 Ultra\n📶Dubay 2 sim\n💽Xotira 12/256 GB\n☑️Holati ideal\n☑️Kafolat 1 oy\n📦Karopkasi bor\n🔋Batareka 5000mAh\n💰Narxi 500$\n📌Manzil: Qo’qon shahar,\n     Furqat 100 (Kappon)\n🛒Nasiya savdo✅\n📞+998910010404\n📞+998912046465",
+   "memory": "12/256 GB",
+   "price": 500,
+   "state": "Ideal",
+   "box": "Bor",
+   "branch": 1794379620332,
+   "warranty": "1 oy",
+   "id": 6885091914,
+   "photos": [
+    "photos/6885091914_0.jpg"
+   ],
+   "sold": false,
+   "imported": true,
+   "channel_msgs": [
+    7890
+   ],
+   "posted_at": 1796885093,
+   "created": "2026-12-10 11:44"
   }
  ],
  "branches": [
