@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 15:09:46",
+ "updated": "2026-12-10 18:03:21",
  "kurs": 12150,
  "phone": "",
  "tg": "",
@@ -2909,6 +2909,26 @@
    ],
    "posted_at": 1796891719,
    "created": "2026-12-10 13:35"
+  },
+  {
+   "name": "IPhone 16 Pro Max",
+   "desc": "📱IPhone 16 Pro Max\n💽Xotira 256 GB\n☑️Holati ideal\n☑️Kafolat 1 oy\n📦Karopkasi yoʻq\n🔋Batareka 88%\n💰Naqtga 880$\n📌Manzil: Qoʻqon shahar,\n     Istiqlol 37 uy (Gorod)\n🛒Nasiya savdo✅\n📞+998912046465\n📞+998910010404",
+   "memory": "256 GB",
+   "battery": "88%",
+   "price": 880,
+   "state": "Ideal",
+   "box": "Bor",
+   "branch": 1794386923402,
+   "warranty": "1 oy",
+   "id": 6907784778,
+   "photos": [],
+   "sold": false,
+   "imported": true,
+   "channel_msgs": [
+    7896
+   ],
+   "posted_at": 1796907799,
+   "created": "2026-12-10 18:03"
   }
  ],
  "branches": [
