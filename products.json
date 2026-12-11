@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 11:09:57",
+ "updated": "2026-12-11 12:25:05",
  "kurs": 12150,
  "phone": "",
  "tg": "",
@@ -2939,6 +2939,28 @@
    "old": null,
    "sale": "",
    "sale_until": ""
+  },
+  {
+   "name": "IPhone 13 Pro",
+   "desc": "📱IPhone 13 Pro\n💽Xotira 128 GB \n☑️Holati ideal\n☑️Kafolat 1 oy\n📦Karobkasi bor\n🔋Batareka 96%\n💰Naqtga 400$\n📌Manzil: Qo'qon shahar,\n     Furqat 100 uy (Kappon)\n🛒Nasiya savdo✅\n📞+998912046465\n📞+998910010404",
+   "memory": "128 GB",
+   "battery": "96%",
+   "price": 400,
+   "state": "Ideal",
+   "box": "Bor",
+   "branch": 1794379620332,
+   "warranty": "1 oy",
+   "id": 6973903325,
+   "photos": [
+    "photos/6973903325_0.jpg"
+   ],
+   "sold": false,
+   "imported": true,
+   "channel_msgs": [
+    7901
+   ],
+   "posted_at": 1796973904,
+   "created": "2026-12-11 12:25"
   }
  ],
  "branches": [
