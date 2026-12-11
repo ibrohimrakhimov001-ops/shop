@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 20:20:13",
+ "updated": "2026-12-11 20:29:16",
  "kurs": 12250,
  "phone": "",
  "tg": "",
@@ -497,10 +497,10 @@
    "desc": "📱IPhone 15 Pro (2 sim)\n💽Xotira 256 GB \n☑️Holati ideal\n☑️Kafolat 1 oy\n📦Karopkasi yo’q\n🔋Batareka 91%\n💰Naqtga 690$\n📌Manzil: Qo’qon shahar,\n     Furqat 100 (Kappon )\n🛒Nasiya savdo✅\n📞+998910010404\n📞+998912046465",
    "memory": "256 GB",
    "battery": "91%",
-   "price": 690,
+   "price": 660,
    "state": "Ideal",
    "box": "Yo'q",
-   "branch": 1794379620332,
+   "branch": "1794379620332",
    "warranty": "1 oy",
    "id": 1794475445,
    "photos": [
@@ -516,7 +516,11 @@
     7795
    ],
    "posted_at": 1797002413,
-   "views_at_post": 28
+   "views_at_post": 28,
+   "brand": "iPhone",
+   "old": null,
+   "sale": "",
+   "sale_until": ""
   },
   {
    "name": "Samsung S24 Ultra",
