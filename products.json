@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 14:29:54",
+ "updated": "2026-12-11 16:10:02",
  "kurs": 12150,
  "phone": "",
  "tg": "",
@@ -2106,9 +2106,14 @@
    "sold": false,
    "imported": true,
    "channel_msgs": [
+    7906
+   ],
+   "created": "2026-11-25 15:22",
+   "old_msgs": [
     7728
    ],
-   "created": "2026-11-25 15:22"
+   "posted_at": 1796987402,
+   "views_at_post": 10
   },
   {
    "name": "Honor X5es",
@@ -3054,5 +3059,5 @@
  },
  "post": false,
  "repost_h": 2.0,
- "last_auto": 1796980199
+ "last_auto": 1796987402
 }
