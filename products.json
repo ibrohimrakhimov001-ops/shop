@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 13:57:33",
+ "updated": "2026-12-12 15:00:27",
  "kurs": 12250,
  "phone": "",
  "tg": "",
@@ -1889,9 +1889,14 @@
    "sold": false,
    "imported": true,
    "channel_msgs": [
+    7916
+   ],
+   "created": "2026-11-23 17:04",
+   "old_msgs": [
     7706
    ],
-   "created": "2026-11-23 17:04"
+   "posted_at": 1797069627,
+   "views_at_post": 14
   },
   {
    "name": "IPhone 13 Pro Max",
@@ -3094,5 +3099,5 @@
  },
  "post": false,
  "repost_h": 2.0,
- "last_auto": 1797062424
+ "last_auto": 1797069627
 }
