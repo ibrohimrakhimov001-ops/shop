@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 09:00:18",
+ "updated": "2026-12-12 11:00:21",
  "kurs": 12250,
  "phone": "",
  "tg": "",
@@ -1648,15 +1648,16 @@
    "sold": false,
    "imported": true,
    "channel_msgs": [
-    7816
+    7910
    ],
    "created": "2026-11-19 15:31",
    "old_msgs": [
     7685,
-    7785
+    7785,
+    7816
    ],
-   "posted_at": 1796358772,
-   "views_at_post": 8
+   "posted_at": 1797055221,
+   "views_at_post": 14
   },
   {
    "name": "IPhone 13 Pro",
@@ -3066,5 +3067,5 @@
  },
  "post": false,
  "repost_h": 2.0,
- "last_auto": 1797048018
+ "last_auto": 1797055221
 }
