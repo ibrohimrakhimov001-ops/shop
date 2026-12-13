@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 09:00:40",
+ "updated": "2026-12-13 11:20:42",
  "kurs": 12250,
  "phone": "",
  "tg": "",
@@ -1703,16 +1703,17 @@
    "sold": false,
    "imported": true,
    "channel_msgs": [
-    7888
+    7921
    ],
    "created": "2026-11-20 13:49",
    "old_msgs": [
     7690,
     7806,
-    7845
+    7845,
+    7888
    ],
-   "posted_at": 1796875778,
-   "views_at_post": 11
+   "posted_at": 1797142842,
+   "views_at_post": 12
   },
   {
    "name": "Redmi Pad 2 4G",
@@ -3105,5 +3106,5 @@
  },
  "post": false,
  "repost_h": 2.0,
- "last_auto": 1797134440
+ "last_auto": 1797142842
 }
