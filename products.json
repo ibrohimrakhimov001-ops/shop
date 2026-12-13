@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 13:20:45",
+ "updated": "2026-12-13 17:25:30",
  "kurs": 12250,
  "phone": "",
  "tg": "",
@@ -3102,6 +3102,28 @@
    ],
    "posted_at": 1797142992,
    "created": "2026-12-13 11:23"
+  },
+  {
+   "name": "IPhone 15 Pro Max",
+   "desc": "📱IPhone 15 Pro Max\n💽Xotira 256GB \n☑️Holati ideal\n☑️Kafolat 1 oy\n📦Karopkasi bor\n🔋Batareka 89%\n💰Naqtga 735$\n📌Manzil: Qo’qon shahar,\n     Furqat 100 (Kappon)\n🛒Nasiya savdo✅\n📞+998910010404\n📞+998912046465",
+   "memory": "256 GB",
+   "battery": "89%",
+   "price": 735,
+   "state": "Ideal",
+   "box": "Bor",
+   "branch": 1794379620332,
+   "warranty": "1 oy",
+   "id": 7164729049,
+   "photos": [
+    "photos/7164729049_0.jpg"
+   ],
+   "sold": false,
+   "imported": true,
+   "channel_msgs": [
+    7926
+   ],
+   "posted_at": 1797164730,
+   "created": "2026-12-13 17:25"
   }
  ],
  "branches": [
