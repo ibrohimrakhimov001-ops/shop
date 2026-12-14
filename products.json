@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 15:34:48",
+ "updated": "2026-12-14 15:35:02",
  "kurs": 12250,
  "phone": "",
  "tg": "",
@@ -3028,7 +3028,7 @@
    "photos": [
     "photos/7065039558_0.jpg"
    ],
-   "sold": false,
+   "sold": true,
    "imported": true,
    "channel_msgs": [
     7915
