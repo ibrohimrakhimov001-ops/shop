@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 15:36:09",
+ "updated": "2026-12-14 17:11:34",
  "kurs": 12250,
  "phone": "",
  "tg": "",
@@ -1401,7 +1401,7 @@
    "sold": false,
    "imported": true,
    "channel_msgs": [
-    7889
+    7933
    ],
    "created": "2026-11-15 13:32",
    "old_msgs": [
@@ -1409,10 +1409,11 @@
     7741,
     7783,
     7814,
-    7844
+    7844,
+    7889
    ],
-   "posted_at": 1796882981,
-   "views_at_post": 11,
+   "posted_at": 1797250294,
+   "views_at_post": 14,
    "brand": "iPhone",
    "old": null,
    "sale": "",
@@ -3200,5 +3201,5 @@
  },
  "post": false,
  "repost_h": 2.0,
- "last_auto": 1797243092
+ "last_auto": 1797250294
 }
