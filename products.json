@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 12:47:22",
+ "updated": "2026-12-16 13:54:24",
  "kurs": 12250,
  "phone": "",
  "tg": "",
@@ -3224,6 +3224,28 @@
    ],
    "posted_at": 1797337762,
    "created": "2026-12-15 17:29"
+  },
+  {
+   "name": "IPhone 17 Pro",
+   "desc": "📱IPhone 17 Pro\n💽Xotira 256 GB\n☑️Holati zo’r\n☑️Kafolat 1 oy\n📦Karopkasi bor\n🔋Batareka 100%\n💰Naqtga 1100$\n📌Manzil: Qo’qon shahar,\n     Furqat 100 uy (Kappon)\n🛒Nasiya savdoga✅\n📞+998912046465\n📞+998910010404",
+   "memory": "256 GB",
+   "battery": "100%",
+   "price": 1100,
+   "state": "Zo'r",
+   "box": "Bor",
+   "branch": 1794379620332,
+   "warranty": "1 oy",
+   "id": 7411262358,
+   "photos": [
+    "photos/7411262358_0.jpg"
+   ],
+   "sold": false,
+   "imported": true,
+   "channel_msgs": [
+    7947
+   ],
+   "posted_at": 1797411263,
+   "created": "2026-12-16 13:54"
   }
  ],
  "branches": [
