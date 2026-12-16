@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 13:54:24",
+ "updated": "2026-12-16 14:06:20",
  "kurs": 12250,
  "phone": "",
  "tg": "",
@@ -3233,11 +3233,11 @@
    "price": 1100,
    "state": "Zo'r",
    "box": "Bor",
-   "branch": 1794379620332,
+   "branch": "1794379620332",
    "warranty": "1 oy",
    "id": 7411262358,
    "photos": [
-    "photos/7411262358_0.jpg"
+    "photos/7411262358_79973_0.jpg"
    ],
    "sold": false,
    "imported": true,
@@ -3245,7 +3245,11 @@
     7947
    ],
    "posted_at": 1797411263,
-   "created": "2026-12-16 13:54"
+   "created": "2026-12-16 13:54",
+   "brand": "iPhone",
+   "old": null,
+   "sale": "",
+   "sale_until": ""
   }
  ],
  "branches": [
