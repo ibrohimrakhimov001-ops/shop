@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 12:45:37",
+ "updated": "2026-12-17 13:01:33",
  "kurs": 12250,
  "phone": "",
  "tg": "",
@@ -3311,6 +3311,28 @@
    ],
    "posted_at": 1797493537,
    "created": "2026-12-17 12:45"
+  },
+  {
+   "name": "IPhone 13 mini",
+   "desc": "📱IPhone 13 mini\n💽Xotira 128GB\n☑️Holati zo’r\n☑️Kafolat 1 oy\n📦Karopkasi yoʻq\n🔋Batareka 86\n💰Naqtga 250$\n📌Manzil: Qo’qon shahar,\n     Furqat 100 uy (Kappon)\n🛒Nasiya savdo✅\n📞+998912046465\n📞+998910010404",
+   "memory": "128 GB",
+   "battery": "86%",
+   "price": 250,
+   "state": "Zo'r",
+   "box": "Bor",
+   "branch": 1794379620332,
+   "warranty": "1 oy",
+   "id": 7494492647,
+   "photos": [
+    "photos/7494492647_0.jpg"
+   ],
+   "sold": false,
+   "imported": true,
+   "channel_msgs": [
+    7956
+   ],
+   "posted_at": 1797494493,
+   "created": "2026-12-17 13:01"
   }
  ],
  "branches": [
