@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 17:16:41",
+ "updated": "2026-12-18 18:02:12",
  "kurs": 12250,
  "phone": "",
  "tg": "",
@@ -3332,6 +3332,28 @@
    ],
    "posted_at": 1797596201,
    "created": "2026-12-18 17:16"
+  },
+  {
+   "name": "IPhone 11",
+   "desc": "📱IPhone 11\n💽Xotira 64 GB \n☑️Holati zo’r\n☑️Kafolat 1 oy\n📦Karopkasi yuq\n🔋Batareka 100%\n💰Naqtga 120$\n📌Manzil: Qo’qon shahar,\n     Furqat 100 uy (Kappon)\n🛒Nasiya savdo✅\n📞+998912046465\n📞+998910010404",
+   "memory": "64 GB",
+   "battery": "100%",
+   "price": 120,
+   "state": "Zo'r",
+   "box": "Yo'q",
+   "branch": 1794379620332,
+   "warranty": "1 oy",
+   "id": 7598930993,
+   "photos": [
+    "photos/7598930993_0.jpg"
+   ],
+   "sold": false,
+   "imported": true,
+   "channel_msgs": [
+    7967
+   ],
+   "posted_at": 1797598931,
+   "created": "2026-12-18 18:02"
   }
  ],
  "branches": [
