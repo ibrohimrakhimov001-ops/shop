@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 11:32:19",
+ "updated": "2026-12-18 17:16:41",
  "kurs": 12250,
  "phone": "",
  "tg": "",
@@ -3311,6 +3311,27 @@
    ],
    "posted_at": 1797493537,
    "created": "2026-12-17 12:45"
+  },
+  {
+   "name": "Samsung Z Flip 6",
+   "desc": "📱Samsung Z Flip 6\n💽Xotira 12/256 GB\n☑️Holati ideal\n☑️Kafolat 1 oy\n📦Karopkasi yo’q\n🔋Batareka 4000mAh\n💰Naqtga 350$\n📌Manzil: Qo’qon shahar,\n     Furqat 100 (Kappon)\n🛒Nasiya savdo✅\n📞+998910010404\n📞+998912046465",
+   "memory": "12/256 GB",
+   "price": 350,
+   "state": "Ideal",
+   "box": "Yo'q",
+   "branch": 1794379620332,
+   "warranty": "1 oy",
+   "id": 7596197425,
+   "photos": [
+    "photos/7596197425_0.jpg"
+   ],
+   "sold": false,
+   "imported": true,
+   "channel_msgs": [
+    7965
+   ],
+   "posted_at": 1797596201,
+   "created": "2026-12-18 17:16"
   }
  ],
  "branches": [
