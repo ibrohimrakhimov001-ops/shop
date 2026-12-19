@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 13:42:26",
+ "updated": "2026-12-19 15:45:15",
  "kurs": 12250,
  "phone": "",
  "tg": "",
@@ -3350,6 +3350,28 @@
    ],
    "posted_at": 1797669746,
    "created": "2026-12-19 13:42"
+  },
+  {
+   "name": "IPhone Xs Max",
+   "desc": "📱IPhone Xs Max\n💽Xotira 256 GB \n☑️Holati zo’r\n☑️Kafolat 1 oy\n📦Karopkasi yuq\n🔋Batareka 100%\n💰Naqtga 180$\n📌Manzil: Qo'qon shahar,\n     Furqat 100 uy (Kappon)\n🛒Nasiya savdo✅\n📞+998912046465\n📞+998910010404",
+   "memory": "256 GB",
+   "battery": "100%",
+   "price": 180,
+   "state": "Zo'r",
+   "box": "Yo'q",
+   "branch": 1794379620332,
+   "warranty": "1 oy",
+   "id": 7677113650,
+   "photos": [
+    "photos/7677113650_0.jpg"
+   ],
+   "sold": false,
+   "imported": true,
+   "channel_msgs": [
+    7969
+   ],
+   "posted_at": 1797677114,
+   "created": "2026-12-19 15:45"
   }
  ],
  "branches": [
