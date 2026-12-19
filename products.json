@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 18:40:45",
+ "updated": "2026-12-19 18:41:29",
  "kurs": 12250,
  "phone": "",
  "tg": "",
@@ -3416,6 +3416,28 @@
    ],
    "posted_at": 1797687644,
    "created": "2026-12-19 18:40"
+  },
+  {
+   "name": "iPhone 18 Pro Max",
+   "desc": "📱iPhone 18 Pro Max\n💽Xotira 256 GB\n☑️Holati yangidek\n☑️Kafolat 1 oy\n📦Karopkasi bor\n🔋Batareka 100% 41 sikl\n💰Naqtga 1600$\n📌Manzil: Qo’qon shahar,\n     Istiqlol 37 uy (Gorod)\n🛒Nasiya savdo✅\n📞+998912046465\n📞+998910010404",
+   "memory": "256 GB",
+   "battery": "100%",
+   "price": 1600,
+   "state": "Yangi",
+   "box": "Bor",
+   "branch": 1794386923402,
+   "warranty": "1 oy",
+   "id": 7687687962,
+   "photos": [
+    "photos/7687687962_0.jpg"
+   ],
+   "sold": false,
+   "imported": true,
+   "channel_msgs": [
+    7972
+   ],
+   "posted_at": 1797687689,
+   "created": "2026-12-19 18:41"
   }
  ],
  "branches": [
