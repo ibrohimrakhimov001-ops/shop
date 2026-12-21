@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 12:58:54",
+ "updated": "2026-12-21 09:49:38",
  "kurs": 12250,
  "phone": "",
  "tg": "",
@@ -3445,9 +3445,9 @@
    "memory": "256 GB",
    "battery": "81%",
    "price": 570,
-   "state": "Yangi",
+   "state": "Ideal",
    "box": "Bor",
-   "branch": 1794386923402,
+   "branch": "1794386923402",
    "warranty": "1 oy",
    "id": 7753531593,
    "photos": [
@@ -3459,7 +3459,11 @@
     7973
    ],
    "posted_at": 1797753533,
-   "created": "2026-12-20 12:58"
+   "created": "2026-12-20 12:58",
+   "brand": "iPhone",
+   "old": null,
+   "sale": "",
+   "sale_until": ""
   }
  ],
  "branches": [
