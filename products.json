@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 09:49:38",
+ "updated": "2026-12-21 09:50:07",
  "kurs": 12250,
  "phone": "",
  "tg": "",
@@ -3319,11 +3319,11 @@
    "price": 350,
    "state": "Ideal",
    "box": "Yo'q",
-   "branch": 1794379620332,
+   "branch": "1794379620332",
    "warranty": "1 oy",
    "id": 7596197425,
    "photos": [
-    "photos/7596197425_0.jpg"
+    "photos/7596197425_7418_0.jpg"
    ],
    "sold": false,
    "imported": true,
@@ -3331,7 +3331,12 @@
     7965
    ],
    "posted_at": 1797596201,
-   "created": "2026-12-18 17:16"
+   "created": "2026-12-18 17:16",
+   "brand": "Samsung",
+   "battery": "",
+   "old": null,
+   "sale": "",
+   "sale_until": ""
   },
   {
    "name": "1️⃣8️⃣🔠🔠🔠🔠🔠🔠",
