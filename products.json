@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 09:54:14",
+ "updated": "2026-12-21 09:54:20",
  "kurs": 12250,
  "phone": "",
  "tg": "",
@@ -3507,18 +3507,18 @@
  ],
  "banners": [
   {
-   "id": 1794671915106,
-   "img": "photos/banner_1794671915106_71915.jpg",
-   "text": true,
-   "title": "18 Pro Max sotuv xiti🔥",
-   "tag": "",
-   "link": ""
-  },
-  {
    "id": 1794477975598,
    "img": "photos/banner_1794477975598_77975.jpg",
    "text": true,
    "title": "Ishonch bilan oson nasiyaga oling",
+   "tag": "",
+   "link": ""
+  },
+  {
+   "id": 1794671915106,
+   "img": "photos/banner_1794671915106_71915.jpg",
+   "text": true,
+   "title": "18 Pro Max sotuv xiti🔥",
    "tag": "",
    "link": ""
   },
