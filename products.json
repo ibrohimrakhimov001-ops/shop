@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 09:53:23",
+ "updated": "2026-12-21 09:53:38",
  "kurs": 12250,
  "phone": "",
  "tg": "",
@@ -3288,7 +3288,15 @@
     7951
    ],
    "posted_at": 1797427662,
-   "created": "2026-12-16 18:27"
+   "created": "2026-12-16 18:27",
+   "brand": "Boshqa",
+   "battery": "",
+   "box": "Yo‘q",
+   "warranty": "",
+   "old": null,
+   "sale": "",
+   "sale_until": "",
+   "branch": "1794386923402"
   },
   {
    "name": "IPhone 12 Pro",
