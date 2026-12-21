@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 09:52:15",
+ "updated": "2026-12-21 09:53:20",
  "kurs": 12250,
  "phone": "",
  "tg": "",
@@ -3354,7 +3354,15 @@
     7968
    ],
    "posted_at": 1797669746,
-   "created": "2026-12-19 13:42"
+   "created": "2026-12-19 13:42",
+   "brand": "Boshqa",
+   "battery": "",
+   "box": "Yo‘q",
+   "warranty": "",
+   "old": null,
+   "sale": "",
+   "sale_until": "",
+   "branch": "1794386923402"
   },
   {
    "name": "IPhone Xs Max",
