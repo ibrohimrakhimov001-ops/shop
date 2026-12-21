@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 13:47:21",
+ "updated": "2026-12-21 17:51:56",
  "kurs": 12250,
  "phone": "",
  "tg": "",
@@ -3573,6 +3573,29 @@
    ],
    "posted_at": 1797841770,
    "created": "2026-12-21 13:29"
+  },
+  {
+   "name": "iPhone 14 Pro",
+   "desc": "📱iPhone 14 Pro\n💽Xotira 128 GB\n☑️Aybi rasmda✅\n☑️Kafolat 1 oy\n📦Karopkasi yo’q\n🔋Batareka 93%\n💰Naqtga 450$\n📌Manzil: Qo'qon shahar,\n     Istiqlol 37 uy (Gorod)\n🛒Nasiya savdo✅\n📞+998912046465\n📞+998910010404",
+   "memory": "128 GB",
+   "battery": "93%",
+   "price": 450,
+   "box": "Yo'q",
+   "branch": 1794386923402,
+   "warranty": "1 oy",
+   "id": 7857512649,
+   "photos": [
+    "photos/7857512649_0.jpg",
+    "photos/7857512649_1.jpg"
+   ],
+   "sold": false,
+   "imported": true,
+   "channel_msgs": [
+    7987,
+    7988
+   ],
+   "posted_at": 1797857515,
+   "created": "2026-12-21 17:51"
   }
  ],
  "branches": [
