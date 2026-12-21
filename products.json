@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 09:53:40",
+ "updated": "2026-12-21 09:54:10",
  "kurs": 12250,
  "phone": "",
  "tg": "",
@@ -3506,14 +3506,6 @@
   }
  ],
  "banners": [
-  {
-   "id": 1795945199698,
-   "img": "photos/banner_1795945199698_45199.jpg",
-   "text": true,
-   "title": "iPhone 11 atiga 1.800.000 so'm",
-   "tag": "Aksiya",
-   "link": "p:1794578016"
-  },
   {
    "id": 1794671915106,
    "img": "photos/banner_1794671915106_71915.jpg",
