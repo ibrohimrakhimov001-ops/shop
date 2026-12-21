@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 13:01:35",
+ "updated": "2026-12-21 13:29:30",
  "kurs": 12250,
  "phone": "",
  "tg": "",
@@ -3551,6 +3551,28 @@
    ],
    "posted_at": 1797840095,
    "created": "2026-12-21 13:01"
+  },
+  {
+   "name": "iPhone 12 Pro",
+   "desc": "📱iPhone 12 Pro\n💽Xotira 128 GB\n☑️Holati ideal🔥\n☑️Kafolat 1 oy\n📦Karopkasi yo’q\n🔋Batareka 86%\n💰Naqtga 270$🔥\n📌Manzil: Qo'qon shahar,\n     Istiqlol 37 uy (Gorod)\n🛒Nasiya savdo✅\n📞+998912046465\n📞+998910010404",
+   "memory": "128 GB",
+   "battery": "86%",
+   "price": 270,
+   "state": "Ideal",
+   "box": "Yo'q",
+   "branch": 1794386923402,
+   "warranty": "1 oy",
+   "id": 7841769003,
+   "photos": [
+    "photos/7841769003_0.jpg"
+   ],
+   "sold": false,
+   "imported": true,
+   "channel_msgs": [
+    7985
+   ],
+   "posted_at": 1797841770,
+   "created": "2026-12-21 13:29"
   }
  ],
  "branches": [
