@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 12:52:52",
+ "updated": "2026-12-23 12:53:21",
  "kurs": 12250,
  "phone": "",
  "tg": "",
@@ -3670,11 +3670,11 @@
    "price": 300,
    "state": "Ideal",
    "box": "Yo'q",
-   "branch": 1794379620332,
+   "branch": "1794379620332",
    "warranty": "1 oy",
    "id": 8012286393,
    "photos": [
-    "photos/8012286393_0.jpg"
+    "photos/8012286393_1269_0.jpg"
    ],
    "sold": false,
    "imported": true,
@@ -3682,7 +3682,11 @@
     7997
    ],
    "posted_at": 1798012287,
-   "created": "2026-12-23 12:51"
+   "created": "2026-12-23 12:51",
+   "brand": "iPhone",
+   "old": null,
+   "sale": "",
+   "sale_until": ""
   },
   {
    "name": "iPhone 14 Pro Max",
