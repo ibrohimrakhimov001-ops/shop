@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 13:14:22",
+ "updated": "2026-12-23 15:41:25",
  "kurs": 12250,
  "phone": "",
  "tg": "",
@@ -3753,6 +3753,28 @@
    "old": null,
    "sale": "",
    "sale_until": ""
+  },
+  {
+   "name": "IPhone 13 Pro",
+   "desc": "📱IPhone 13 Pro\n📶 2 Sim karta✅\n💽Xotira 512GB \n☑️Holati ideal🔥\n☑️Kafolat 1 oy\n📦Karopkasi yo’q\n🔋Batareka 90%\n💰Naqtga 460$\n📌Manzil: Qo’qon shahar,\n     Furqat 100 uy (Kappon)\n🛒Nasiya savdo✅\n📞+998912046465\n📞+998910010404",
+   "memory": "512 GB",
+   "battery": "90%",
+   "price": 460,
+   "state": "Ideal",
+   "box": "Yo'q",
+   "branch": 1794379620332,
+   "warranty": "1 oy",
+   "id": 8022484782,
+   "photos": [
+    "photos/8022484782_0.jpg"
+   ],
+   "sold": false,
+   "imported": true,
+   "channel_msgs": [
+    8000
+   ],
+   "posted_at": 1798022485,
+   "created": "2026-12-23 15:41"
   }
  ],
  "branches": [
