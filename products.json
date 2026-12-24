@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 12:27:52",
+ "updated": "2026-12-24 12:29:42",
  "kurs": 12250,
  "phone": "",
  "tg": "",
@@ -3804,16 +3804,16 @@
   {
    "name": "IPhone 14 Pro nax",
    "desc": "📱IPhone 14 Pro nax\n📶 2 Sim karta✅\n💽Xotira 512GB \n☑️Holati ideal🔥\n☑️Kafolat 1 oy\n📦Karopkasi yo’q\n🔋Batareka 89%\n💰Naqtga 600$\n📌Manzil: Qo’qon shahar,\n     Furqat 100 uy (Kappon)\n🛒Nasiya savdo✅\n📞+998912046465\n📞+998910010404",
-   "memory": "512 GB",
+   "memory": "256 GB",
    "battery": "89%",
    "price": 600,
    "state": "Ideal",
-   "box": "Yo'q",
-   "branch": 1794379620332,
+   "box": "Yo‘q",
+   "branch": "1794379620332",
    "warranty": "1 oy",
    "id": 8097269816,
    "photos": [
-    "photos/8097269816_0.jpg"
+    "photos/8097269816_82192_0.jpg"
    ],
    "sold": false,
    "imported": true,
@@ -3821,7 +3821,11 @@
     8003
    ],
    "posted_at": 1798097270,
-   "created": "2026-12-24 12:27"
+   "created": "2026-12-24 12:27",
+   "brand": "iPhone",
+   "old": null,
+   "sale": "",
+   "sale_until": ""
   }
  ],
  "branches": [
