@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 15:41:48",
+ "updated": "2026-12-28 17:17:12",
  "kurs": 12250,
  "phone": "",
  "tg": "",
@@ -3931,6 +3931,28 @@
    ],
    "posted_at": 1798368108,
    "created": "2026-12-27 15:41"
+  },
+  {
+   "name": "IPhone 13",
+   "desc": "📱IPhone 13\n📶 2 Sim karta✅\n💽Xotira 512 GB \n☑️Holati ideal\n☑️Kafolat 1 oy\n📦Karopkasi yo’q\n🔋Batareka 89%\n💰Naqtga 360$\n📌Manzil: Qo'qon shahar,\n     Furqat 100 uy (Kappon)\n🛒Nasiya savdo✅\n📞+998912046465\n📞+998910010404",
+   "memory": "512 GB",
+   "battery": "89%",
+   "price": 360,
+   "state": "Ideal",
+   "box": "Yo'q",
+   "branch": 1794379620332,
+   "warranty": "1 oy",
+   "id": 8460231048,
+   "photos": [
+    "photos/8460231048_0.jpg"
+   ],
+   "sold": false,
+   "imported": true,
+   "channel_msgs": [
+    8017
+   ],
+   "posted_at": 1798460231,
+   "created": "2026-12-28 17:17"
   }
  ],
  "branches": [
