@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 11:34:28",
+ "updated": "2027-01-01 18:11:48",
  "kurs": 12250,
  "phone": "",
  "tg": "",
@@ -3997,6 +3997,27 @@
    ],
    "posted_at": 1798698864,
    "created": "2026-12-31 11:34"
+  },
+  {
+   "name": "Samsung S21+",
+   "desc": "📱Samsung S21+\n💽Xotira 256GB \n☑️Holati ideal\n☑️Kafolat 1 oy\n📦Karopkasi yo’q\n🔋Batareka 4800mAh\n💰Naqtga 230$\n📌Manzil: Qo'qon shahar,\n     Furqat 100 uy (Kappon)\n🛒Nasiya savdo✅\n📞+998912046465\n📞+998910010404",
+   "memory": "256 GB",
+   "price": 230,
+   "state": "Ideal",
+   "box": "Yo'q",
+   "branch": 1794379620332,
+   "warranty": "1 oy",
+   "id": 8809103837,
+   "photos": [
+    "photos/8809103837_0.jpg"
+   ],
+   "sold": false,
+   "imported": true,
+   "channel_msgs": [
+    8021
+   ],
+   "posted_at": 1798809105,
+   "created": "2027-01-01 18:11"
   }
  ],
  "branches": [
